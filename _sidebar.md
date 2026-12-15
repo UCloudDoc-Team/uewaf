@@ -10,7 +10,6 @@
   - [回收策略](/uewaf/steer/recycling_strategy)
 - 快速上手
   - [接入 SaaS 版 UWAF](/uewaf/use/access_uwaf)
-  - [接入 ULB 版 UWAF](/uewaf/use/ulb_with_uwaf)
   - [CDN 结合 UWAF](/uewaf/use/cdn_with_uwaf)
   - [DDoS 结合 UWAF](/uewaf/use/ddos_with_uwaf)
 - 操作指南

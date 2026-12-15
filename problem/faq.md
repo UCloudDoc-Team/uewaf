@@ -28,7 +28,7 @@ UWAF 系统对漏洞攻击的阻断称为“虚拟补丁”，意味着并非是
 
 ### 如果源站是 ULB 负载均衡网关，是直接填写网关的 IP 还是填写子网主机 IP？
 
-如果有外网 ULB，则填写 ULB 网关的 IP 即可，不需要填写子网主机 IP。对于请求代理型 ULB，推荐使用[ULB 版 UWAF](/uewaf/use/ulb_with_uwaf)，可用区域见[价格说明-ULB 版 UWAF](/uewaf/steer/price?id=ULB版UWAF)。
+如果有外网 ULB，则填写 ULB 网关的 IP 即可，不需要填写子网主机 IP。
 
 ### UWAF 上的域名开启【HTTP2 转发】需要注意什么？
 
